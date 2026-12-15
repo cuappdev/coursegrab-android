@@ -2,7 +2,7 @@
 agp = "9.5.1"
 kotlin = "2.5.0"
 ksp = "2.3.15"
-hilt = "2.60.1"
+hilt = "2.61"
 google-services = "4.6.0"
 firebase-crashlytics-gradle = "3.0.8"
 firebase-bom = "35.2.0"
